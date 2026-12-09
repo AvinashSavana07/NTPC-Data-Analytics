@@ -1,2 +1,2 @@
-notebooks/*.ipynb linguist-generated=true
+*.ipynb linguist-vendored
 *.sql linguist-detectable=true

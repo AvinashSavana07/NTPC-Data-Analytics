@@ -9,8 +9,6 @@ An end-to-end, industry-grade Data Analytics & Business Intelligence portfolio p
 
 Built using **Python, SQL (SQLite), Excel, Power BI (`.pbix` + DAX), and Streamlit**, this repository evaluates 11 years of consolidated financials (**FY2016–FY2026**), 6 years of fuel-wise power generation and renewable energy expansion (**FY2021–FY2026**), coal supply security, operational efficiency (PLF, PAF, receivables, workforce), and NTPC's official 39-station coal fleet.
 
-**Repository URL**: https://github.com/AvinashSavana07/NTPC-Data-Analytics
-
 ## Executive Dashboard Preview
 ![Power BI Executive Overview — Page 1](screenshots/pbi_01_executive_overview.png)
 *Built 5-page Power BI Desktop Dashboard — Page 1: Executive Overview ([Open `.pbix`](powerbi/NTPC_Dashboard.pbix) | [View 5-Page PDF](powerbi/NTPC_Dashboard.pdf))*
