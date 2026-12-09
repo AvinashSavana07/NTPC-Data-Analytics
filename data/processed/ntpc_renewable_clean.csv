@@ -1,0 +1,7 @@
+financial_year,fy_end_year,renewable_capacity_mw,solar_capacity_mw,wind_capacity_mw,hydro_capacity_mw,small_hydro_capacity_mw,renewable_gen_mu,solar_gen_mu,wind_gen_mu,hydro_gen_mu,small_hydro_gen_mu,renewable_cap_share_pct,renewable_gen_share_pct,re_capacity_yoy_pct,re_generation_yoy_pct,solar_share_of_re_cap_pct,solar_share_of_re_gen_pct,solar_cuf_pct,wind_cuf_pct,data_type
+FY2021,2021,5075.0,1155.0,163.0,3725.0,32.0,13230.74,1476.4,296.01,11366.77,91.56,7.71,4.21,,,22.76,11.16,14.59,20.73,Actual Reported + Calculated
+FY2022,2022,5577.0,1657.0,163.0,3725.0,32.0,14642.27,2129.49,337.85,12094.3,80.64,8.09,4.06,9.89,10.67,29.71,14.54,14.67,23.66,Actual Reported + Calculated
+FY2023,2023,7111.68,3191.68,163.0,3725.0,32.0,17799.38,4486.48,324.04,12875.01,113.85,9.82,4.46,27.52,21.56,44.88,25.21,16.05,22.69,Actual Reported + Calculated
+FY2024,2024,7253.0,3283.0,213.0,3725.0,32.0,19323.33,6480.34,338.12,12466.63,38.25,9.72,4.58,1.99,8.56,45.26,33.54,22.53,18.12,Actual Reported + Calculated
+FY2025,2025,10565.0,6212.0,596.0,3725.0,32.0,21603.0,7729.0,390.0,13389.0,95.0,13.44,4.92,45.66,11.8,58.8,35.78,14.2,7.47,Actual Reported + Calculated
+FY2026,2026,16052.84,10652.5,893.34,4475.0,32.0,32842.0,15447.0,1623.0,15677.0,95.0,18.29,7.6,51.94,52.03,66.36,47.03,16.55,20.74,Actual Reported + Calculated

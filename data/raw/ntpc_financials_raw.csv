@@ -1,0 +1,12 @@
+financial_year,fy_end_year,revenue_cr,operating_profit_cr,net_profit_cr,net_worth_cr,fixed_assets_cr,total_debt_cr,group_pat_ar_cr,group_ebitda_ar_cr,dividend_per_share_inr,source_url,data_type
+FY2016,2016,78705.5,20397.22,10162.43,91575.58,92929.36,99423.55,,,,https://www.venturasecurities.com/invest/stocks/ntpc-ltd-share-price/results,Actual Reported
+FY2017,2017,82080.82,22796.83,10089.23,97838.02,104531.66,113773.2,,,4.78,https://www.venturasecurities.com/invest/stocks/ntpc-ltd-share-price/results,Actual Reported
+FY2018,2018,88083.31,23978.74,10056.45,103563.47,128245.42,130048.56,,,5.12,https://www.venturasecurities.com/invest/stocks/ntpc-ltd-share-price/results,Actual Reported
+FY2019,2019,95742.03,25904.82,11961.38,111356.21,150984.53,173058.23,,,6.08,https://www.venturasecurities.com/invest/stocks/ntpc-ltd-share-price/results,Actual Reported
+FY2020,2020,109464.04,34445.12,11496.58,118839.16,187802.79,200629.67,,,3.15,https://www.venturasecurities.com/invest/stocks/ntpc-ltd-share-price/results,Actual Reported
+FY2021,2021,111531.15,37989.51,14285.53,125738.47,203245.18,209472.17,,,6.15,https://www.venturasecurities.com/invest/stocks/ntpc-ltd-share-price/results,Actual Reported
+FY2022,2022,132669.28,42604.59,15940.16,135373.74,224923.02,209743.87,16960.0,,7.0,https://www.venturasecurities.com/invest/stocks/ntpc-ltd-share-price/results,Actual Reported
+FY2023,2023,176206.93,49499.15,16341.58,147023.17,240424.42,221309.12,17121.0,,7.25,https://www.venturasecurities.com/invest/stocks/ntpc-ltd-share-price/results,Actual Reported
+FY2024,2024,178500.88,53757.69,19696.85,160709.27,258933.63,235293.15,21332.0,55393.0,7.75,https://ntpc.co.in/sites/default/files/annual-report/complete-reports/Annual%20Report%202025-26%20%283%29.pdf,Actual Reported
+FY2025,2025,188138.06,56851.96,21739.44,184071.16,271436.58,247914.31,23953.0,59066.0,8.35,https://ntpc.co.in/sites/default/files/annual-report/complete-reports/Annual%20Report%202025-26%20%283%29.pdf,Actual Reported
+FY2026,2026,187384.63,57699.68,24681.66,203175.67,318696.7,267514.25,27546.0,60564.0,9.0,https://ntpc.co.in/media/press-releases/ntpc-announces-robust-financial-performance-fy26,Actual Reported

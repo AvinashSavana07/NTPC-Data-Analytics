@@ -1,0 +1,27 @@
+{
+  "name": "NTPC Corporate Analytics Theme",
+  "dataColors": [
+    "#0B3D91",
+    "#008080",
+    "#D97706",
+    "#15803D",
+    "#0284C7",
+    "#64748B",
+    "#DC2626",
+    "#7C3AED"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0F172A",
+  "tableAccent": "#0B3D91",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontFamily": [
+          {
+            "value": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}

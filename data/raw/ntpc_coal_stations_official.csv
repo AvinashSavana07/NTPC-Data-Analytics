@@ -1,0 +1,40 @@
+plant_id,station_name,ownership_type,entity,state,commissioned_capacity_mw,energy_source,data_type,source_url
+NTPC-01,Barauni,Own Station,NTPC,Bihar,500,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-02,Barh,Own Station,NTPC,Bihar,3300,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-03,Bongaigaon,Own Station,NTPC,Assam,750,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-04,Dadri,Own Station,NTPC,Uttar Pradesh,1840,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-05,Darlipali,Own Station,NTPC,Odisha,1600,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-06,Farakka,Own Station,NTPC,West Bengal,2100,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-07,Feroze Gandhi Unchahar,Own Station,NTPC,Uttar Pradesh,1550,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-08,Gadarwara,Own Station,NTPC,Madhya Pradesh,1600,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-09,Kahalgaon,Own Station,NTPC,Bihar,2340,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-10,Kanti,Own Station,NTPC,Bihar,390,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-11,Khargone,Own Station,NTPC,Madhya Pradesh,1320,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-12,Korba,Own Station,NTPC,Chhattisgarh,2600,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-13,Kudgi,Own Station,NTPC,Karnataka,2400,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-14,Lara,Own Station,NTPC,Chhattisgarh,1600,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-15,Mouda,Own Station,NTPC,Maharashtra,2320,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-16,Nabinagar-NPGC,Own Station,NTPC,Bihar,1980,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-17,North Karanpura,Own Station,NTPC,Jharkhand,1980,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-18,Ramagundam,Own Station,NTPC,Telangana,2600,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-19,Rihand,Own Station,NTPC,Uttar Pradesh,3000,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-20,Simhadri,Own Station,NTPC,Andhra Pradesh,2000,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-21,Singrauli,Own Station,NTPC,Uttar Pradesh,2000,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-22,Sipat,Own Station,NTPC,Chhattisgarh,2980,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-23,Solapur,Own Station,NTPC,Maharashtra,1320,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-24,Talcher Kaniha,Own Station,NTPC,Odisha,3000,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-25,Tanda,Own Station,NTPC,Uttar Pradesh,1320,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-26,Telangana,Own Station,NTPC,Telangana,1600,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+NTPC-27,Vindhyachal,Own Station,NTPC,Madhya Pradesh,4760,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-01,Khulna (Maitree),JV / Subsidiary,BIFPCL,Bangladesh,1320,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-02,Bhilai,JV / Subsidiary,NSPCL,Chhattisgarh,574,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-03,Durgapur,JV / Subsidiary,NSPCL,West Bengal,160,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-04,IGSTPP Jhajjar,JV / Subsidiary,APCPL,Haryana,1500,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-05,Jhabua,JV / Subsidiary,JPL,Madhya Pradesh,600,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-06,Meja,JV / Subsidiary,MUNPL,Uttar Pradesh,1320,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-07,Nabinagar (BRBCL),JV / Subsidiary,BRBCL,Bihar,1000,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-08,Vallur,JV / Subsidiary,NTECL,Tamil Nadu,1500,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-09,Rourkela,JV / Subsidiary,NSPCL,Odisha,370,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-10,Khurja,JV / Subsidiary,THDC,Uttar Pradesh,1320,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-11,Patratu,JV / Subsidiary,PVUNL,Jharkhand,1600,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations
+JV-12,Sinnar TPL,JV / Subsidiary,MAHAGENCO / NTPC,Maharashtra,1350,Coal,Actual Reported,https://ntpc.co.in/power-generation/coal-stations

@@ -1,0 +1,7 @@
+financial_year,fy_end_year,domestic_acq_mmt,captive_and_others_mmt,imported_coal_mmt,captive_mine_production_mmt,data_type,source_url,total_coal_receipt_mmt,captive_share_pct,imported_share_pct,captive_prod_yoy_pct
+FY2020,2020,151.3,16.8,2.8,11.0,Actual Reported,https://www.scribd.com/presentation/954971875/NTPC-Investor-Presentation-2025,170.9,9.83,1.64,
+FY2021,2021,155.2,17.9,1.1,11.3,Actual Reported,https://www.scribd.com/presentation/954971875/NTPC-Investor-Presentation-2025,174.2,10.28,0.63,2.73
+FY2022,2022,167.2,25.9,2.5,14.0,Actual Reported,https://www.scribd.com/presentation/954971875/NTPC-Investor-Presentation-2025,195.6,13.24,1.28,23.89
+FY2023,2023,191.8,27.9,14.6,23.5,Actual Reported,https://www.scribd.com/presentation/954971875/NTPC-Investor-Presentation-2025,234.3,11.91,6.23,67.86
+FY2024,2024,181.3,39.8,9.6,35.6,Actual Reported,https://www.scribd.com/presentation/954971875/NTPC-Investor-Presentation-2025,230.7,17.25,4.16,51.49
+FY2025,2025,206.5,44.5,2.3,45.8,Actual Reported,https://www.scribd.com/presentation/954971875/NTPC-Investor-Presentation-2025,253.3,17.57,0.91,28.65
