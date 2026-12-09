@@ -1,5 +1,7 @@
 # NTPC Power Generation & Business Performance Analytics
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ntpc-data-analytics.streamlit.app) &nbsp; **Live Deployed Dashboard:** https://ntpc-data-analytics.streamlit.app
+
 ![Project Architecture](screenshots/00_project_architecture.png)
 
 ## Project Overview
@@ -28,7 +30,7 @@ Built using **Python, SQL (SQLite), Excel, Power BI (`.pbix` + DAX), and Streaml
 | **Excel Analytics Workbook** | 7-tab formula-driven workbook with KPIs, financial/generation models, and native charts | [`excel/NTPC_Analytics.xlsx`](excel/NTPC_Analytics.xlsx) |
 | **Executive PDF Report** | 6-page publication-grade analytical report with embedded high-res visuals | [`reports/Project_Report.pdf`](reports/Project_Report.pdf) |
 | **Stakeholder Presentation Deck** | 13-slide executive & interview-ready PowerPoint deck (also available as PDF) | [`reports/Project_Presentation.pptx`](reports/Project_Presentation.pptx) |
-| **Streamlit Interactive Web App** | 5-page Python & Plotly interactive dashboard (`streamlit run dashboard/app.py`) | [`dashboard/app.py`](dashboard/app.py) |
+| **Streamlit Interactive Web App** | 5-page Python & Plotly interactive dashboard (`streamlit run dashboard/app.py`) | [https://ntpc-data-analytics.streamlit.app](https://ntpc-data-analytics.streamlit.app) · [`dashboard/app.py`](dashboard/app.py) |
 
 ## Power BI 5-Page Interactive Dashboard Showcase
 Explore the complete interactive Power BI Desktop report in [`powerbi/NTPC_Dashboard.pbix`](powerbi/NTPC_Dashboard.pbix) or review the full 5-page PDF export in [`powerbi/NTPC_Dashboard.pdf`](powerbi/NTPC_Dashboard.pdf) (built with [`powerbi/NTPC_Theme.json`](powerbi/NTPC_Theme.json) and 28 DAX measures in [`powerbi/DAX_Measures.md`](powerbi/DAX_Measures.md)).
