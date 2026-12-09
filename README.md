@@ -10,7 +10,8 @@ Built using **Python, SQL (SQLite), Excel, Power BI (`.pbix` + DAX), and Streaml
 **Repository URL**: https://github.com/AvinashSavana07/NTPC-Data-Analytics
 
 ## Executive Dashboard Preview
-![Executive Dashboard Preview](screenshots/08_dashboard_executive_preview.png)
+![Power BI Executive Overview — Page 1](screenshots/pbi_01_executive_overview.png)
+*Built 5-page Power BI Desktop Dashboard — Page 1: Executive Overview ([Open `.pbix`](powerbi/NTPC_Dashboard.pbix) | [View 5-Page PDF](powerbi/NTPC_Dashboard.pdf))*
 
 ## Key Business Insights at a Glance
 - **2.38x Revenue & 2.43x Net Profit Growth (FY16–FY26)**: Revenue grew from ₹78,705.5 Cr to ₹1,87,384.6 Cr (9.06% CAGR); Attributable Net Profit rose to ₹24,681.7 Cr (Group PAT: ₹27,546 Cr in FY26).
@@ -29,21 +30,41 @@ Built using **Python, SQL (SQLite), Excel, Power BI (`.pbix` + DAX), and Streaml
 | **Stakeholder Presentation Deck** | 13-slide executive & interview-ready PowerPoint deck (also available as PDF) | [`reports/Project_Presentation.pptx`](reports/Project_Presentation.pptx) |
 | **Streamlit Interactive Web App** | 5-page Python & Plotly interactive dashboard (`streamlit run dashboard/app.py`) | [`dashboard/app.py`](dashboard/app.py) |
 
+## Power BI 5-Page Interactive Dashboard Showcase
+Explore the complete interactive Power BI Desktop report in [`powerbi/NTPC_Dashboard.pbix`](powerbi/NTPC_Dashboard.pbix) or review the full 5-page PDF export in [`powerbi/NTPC_Dashboard.pdf`](powerbi/NTPC_Dashboard.pdf) (built with [`powerbi/NTPC_Theme.json`](powerbi/NTPC_Theme.json) and 28 DAX measures in [`powerbi/DAX_Measures.md`](powerbi/DAX_Measures.md)).
+
+### Page 1 — Executive Overview
+![Page 1: Executive Overview](screenshots/pbi_01_executive_overview.png)
+*Headline KPIs (87.79 GW installed capacity, 18.29% RE share), consolidated Revenue/EBITDA/PAT combo chart (FY2016–FY2026), gross generation trend, and installed capacity mix by source.*
+
+| Page 2 — Power Generation Analytics | Page 3 — Financial Performance |
+| :---: | :---: |
+| ![Page 2: Power Generation Analytics](screenshots/pbi_02_power_generation.png) | ![Page 3: Financial Performance](screenshots/pbi_03_financial_performance.png) |
+| *Generation mix by source (Coal, Gas, RE), NTPC vs. All-India Coal PLF outperformance, Gross vs. Net generation, and 6.86% auxiliary consumption.* | *EBITDA, Net Profit & ROE margin trends (FY16–FY26), Consolidated Revenue YoY Growth %, Debt-to-Equity ratio, and FY2016–FY2026 financial summary matrix.* |
+
+| Page 4 — Renewable Energy Analytics | Page 5 — Plant Performance |
+| :---: | :---: |
+| ![Page 4: Renewable Energy Analytics](screenshots/pbi_04_renewable_energy.png) | ![Page 5: Plant Performance](screenshots/pbi_05_plant_performance.png) |
+| *16.05 GW RE capacity (26.75% of 60 GW 2032 target gauge), 10.65 GW Solar capacity, Solar/Wind/Hydro generation mix, and Solar vs. Wind CUF trends.* | *39 official coal stations (67,364 MW), Top 15 stations led by Vindhyachal (4,760 MW), regional capacity donut, and station registry with Illustrative Sample PLF.* |
+
 ## Repository Structure
 ```text
 NTPC-Data-Analytics/
 ├── data/
 │   ├── raw/            # 5 authentic publicly sourced NTPC CSV datasets (Actual Reported)
-│   ├── processed/      # 7 cleaned & feature-engineered CSV datasets (Actual + Calculated)
+│   ├── processed/      # 8 cleaned & feature-engineered CSV datasets (Actual + Calculated)
 │   └── sample/         # Clearly labeled illustrative plant-level PLF dataset (Illustrative Sample)
 ├── notebooks/          # 4 executed Jupyter notebooks (Collection, Cleaning, EDA, Insights)
 ├── sql/                # schema.sql, database_setup.py, ntpc_analytics.db, 27 analysis_queries.sql
 ├── dashboard/          # 5-page interactive Streamlit web app (app.py, charts.py, utils.py)
 ├── excel/              # 7-tab formula-driven workbook (NTPC_Analytics.xlsx)
-├── powerbi/            # Built 5-page NTPC_Dashboard.pbix, NTPC_Dashboard.pdf, 28 DAX measures, NTPC_Theme.json, Dashboard_Guide.md
+├── powerbi/            # Built 5-page NTPC_Dashboard.pbix, NTPC_Dashboard.pdf, DAX_Measures.md, NTPC_Theme.json, Dashboard_Guide.md
 ├── reports/            # Project_Report.pdf, Project_Presentation.pptx, Project_Presentation.pdf, Business_Insights.md
-├── screenshots/        # 9 high-resolution analytical charts & architecture diagram
+├── screenshots/        # 14 high-resolution PNGs (5 Power BI dashboard pages + 9 analytical charts & diagrams)
 ├── docs/               # DATA_DICTIONARY.md, PROJECT_ARCHITECTURE.md, SQL_DOCUMENTATION.md, PORTFOLIO_MATERIALS.md
+├── .gitignore
+├── BUSINESS_INSIGHTS.md
+├── PROJECT_REPORT.md
 ├── requirements.txt
 └── README.md
 ```
