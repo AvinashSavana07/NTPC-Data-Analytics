@@ -1,28 +1,36 @@
-# Power BI Interactive Dashboard Guide (5-Page Corporate Specification)
+# NTPC Power BI Dashboard
 
-## Built Deliverables Included
-- **Interactive Power BI Workbook**: [`powerbi/NTPC_Dashboard.pbix`](NTPC_Dashboard.pbix) — complete 5-page interactive Power BI Desktop report built on the star schema below with the [`NTPC_Theme.json`](NTPC_Theme.json) corporate color palette and [`DAX_Measures.md`](DAX_Measures.md) measures library.
-- **5-Page Recruiter-Friendly PDF Preview**: [`powerbi/NTPC_Dashboard.pdf`](NTPC_Dashboard.pdf) — full-page visual export of all 5 report pages for instant browser/GitHub review without requiring Power BI Desktop.
+The Power BI report is a five-page, 16:9 interactive portfolio view. The redesigned shell pairs a deep-navy frame with light analysis panels, vivid KPI accents, a shared fiscal-year slicer, and page navigation. The companion Streamlit dashboard uses the same NTPC navy, teal and amber system, with additional fuel, reliability and dataset-explorer views.
 
-## Data Model (Star Schema)
-1. **Data Connection**: Power BI Desktop (`NTPC_Dashboard.pbix`) models the cleaned star-schema tables from `data/processed/*.csv` / `sql/ntpc_analytics.db` (9 tables: 2 dimensions + 7 fact tables).
-2. **Corporate Theme**: Styled with [`powerbi/NTPC_Theme.json`](NTPC_Theme.json) (`Segoe UI`, `#0B3D91` primary navy, `#008080` teal, `#D97706` amber, `#15803D` green).
-3. **Relationships**:
-   - `calendar[financial_year]` (1) → (*) `ntpc_financials[financial_year]`
-   - `calendar[financial_year]` (1) → (*) `installed_capacity[financial_year]`
-   - `calendar[financial_year]` (1) → (*) `power_generation[financial_year]`
-   - `calendar[financial_year]` (1) → (*) `renewable_energy[financial_year]`
-   - `calendar[financial_year]` (1) → (*) `operational_kpis[financial_year]`
-   - `calendar[financial_year]` (1) → (*) `fuel_consumption[financial_year]`
-   - `plant_details[plant_id]` (1) → (*) `plant_performance_sample[plant_id]`
+## Report pages
 
-## 5-Page Report Structure & Visuals (`NTPC_Dashboard.pbix` & `NTPC_Dashboard.pdf`)
-| Page | Primary KPI Cards | Core Visuals | Slicers |
-| :--- | :--- | :--- | :--- |
-| **1. Executive Overview** | Latest Installed Capacity (87.79 GW), Total Gross Generation (2.37K BU cumulative), Total Revenue (1.43M Cr cumulative), Total Net Profit (166.45K Cr cumulative), RE Share (18.29%) | Clustered Column + Line (Consolidated Revenue, EBITDA & Net Profit), Line (Gross Power Generation Trend), Stacked Column (Installed Capacity Mix: Coal, Gas, Renewable) | `financial_year` |
-| **2. Power Generation Analytics** | Total Gross Generation (2.37K BU), Total Net Generation (2.20K BU), Renewable Generation (119.44 BU), Auxiliary Consumption % (6.86%) | Stacked Column (Generation Mix by Source: Coal, Gas, Renewable), Clustered Column (NTPC vs All-India Coal PLF %), Area Chart (Gross vs Net Generation) | `financial_year` |
-| **3. Financial Performance** | Total Revenue (1.43M Cr), EBITDA Margin % (29.82% avg; 30.79% in FY26), Net Profit Margin % (11.65% avg), Debt to Equity Ratio (1.43x avg; 1.32x in FY26) | Multi-Line Margin Trends (EBITDA %, Net Profit %, ROE %), Column Chart (Consolidated Revenue YoY Growth %), Summary Matrix Table (`FY2016`–`FY2026`) | `financial_year` |
-| **4. Renewable Energy Analytics** | Renewable Capacity (16.05 GW), Solar Capacity (10.65 GW), Renewable Generation (119.44 BU cumulative; 32.84 BU in FY26), Progress to 60 GW Target % (26.75%) | Gauge (16.05 vs 60.00 GW 2032 Target), Stacked Column (Renewable Generation Mix: Solar, Wind, Hydro), Line (Solar vs Wind CUF Trend %) | `financial_year` |
-| **5. Plant Performance** | Total Coal Stations (39), Total Coal Capacity (67,364 MW), Avg Sample Plant PLF % (74.55%), Largest Station (Vindhyachal 4,760 MW) | Horizontal Bar (Top 15 Coal Stations by Capacity), Donut (Coal Capacity Distribution by Region), Table (Coal Station Registry & Illustrative Sample PLF) | `region` |
+| Page | Decision question | Primary visuals |
+| --- | --- | --- |
+| **Executive Overview** | How large is the group, and how are earnings and output moving? | Latest-year capacity and financial KPIs; revenue and attributable profit trend; gross and net generation trend; latest installed-capacity mix. |
+| **Power Generation** | What is the generation mix and how does the coal fleet perform? | Gross generation by source; installed capacity by source; gross output vs. energy sent out; NTPC vs. all-India coal PLF benchmark. |
+| **Financials** | How are margins, returns and leverage changing? | Revenue and attributable net profit; EBITDA, net-profit and ROE trends; debt-to-equity trend; annual results table. |
+| **Renewables** | How quickly is the clean portfolio growing? | Renewable capacity by technology; renewable generation by technology; 60 GW target progress; renewable capacity and output shares. |
+| **Coal Fleet** | Where is the coal fleet capacity located? | Official station count and capacity; top stations by commissioned MW; regional capacity; station register and explicitly illustrative station PLF sample. |
 
-> **Data Provenance Note**: Pages 1–4 and the 39-station registry on Page 5 reflect **Actual Reported** NTPC data and **Calculated** KPIs. Station-level multi-year PLF figures in the Page 5 table (`plant_performance_sample`) are explicitly labeled **Illustrative Sample** calibrated to NTPC's actual fleet PLF.
+## Filter behavior
+
+- The report-wide financial-year slicer selects the period for all visuals connected to the calendar dimension.
+- Generation, renewable and fuel series begin later than the financial series. A period without observations in a fact table produces a blank visual rather than a zero.
+- The station roster is a static official register and is filtered by region. The sample PLF table is a separate illustrative dataset, not a reported plant KPI.
+- KPI cards show the latest observed year within the current filter context. They do not add annual capacity or ratio values across years.
+
+## Data model and measures
+
+The report uses the cleaned CSV model described in [`../docs/PROJECT_ARCHITECTURE.md`](../docs/PROJECT_ARCHITECTURE.md). The calendar dimension filters the annual financial, capacity, generation, renewable, operational and fuel fact tables. The station dimension relates to the sample plant-performance table. Review [`DAX_Measures.md`](DAX_Measures.md) for the calculation library and [`../docs/DATA_DICTIONARY.md`](../docs/DATA_DICTIONARY.md) for field definitions.
+
+The included [`NTPC_Theme.json`](NTPC_Theme.json) defines the shared Segoe UI typography, high-contrast data colors and understated visual formatting. Editable page artwork is stored in [`assets/grid_intelligence/`](assets/grid_intelligence/) and can be regenerated with [`../scripts/build_powerbi_backgrounds.py`](../scripts/build_powerbi_backgrounds.py). Run `python scripts/build_powerbi_backgrounds.py --pbix powerbi/NTPC_Dashboard.pbix --out-dir powerbi/assets/grid_intelligence` from the project root, then assign the five images through Design → Page background in Power BI Desktop. The native interactive report is [`NTPC_Dashboard.pbix`](NTPC_Dashboard.pbix).
+
+## Preview and provenance
+
+[`NTPC_Dashboard.pdf`](NTPC_Dashboard.pdf) and the `screenshots/pbi_*.png` files are data-backed portfolio previews generated from the cleaned project tables. They use the report's page sequence and color system; they are not a Power BI Desktop export. The `.pbix` remains the interactive report source.
+
+Data is tagged in the processed files as **Actual Reported**, **Calculated**, or **Illustrative Sample**. Pages 1–4 use reported group series and calculated ratios. The coal station register uses official station names and capacities. Station-level annual PLF values are illustrative and must not be presented as official plant performance.
+
+## Open the interactive report
+
+Open [`NTPC_Dashboard.pbix`](NTPC_Dashboard.pbix) in Power BI Desktop. The CSV sources are under `data/processed/`; if refreshing the model, keep the year slicer relationship on the calendar dimension and preserve the illustrative-data note on the Coal Fleet page.
