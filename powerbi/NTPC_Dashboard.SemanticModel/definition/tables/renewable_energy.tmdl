@@ -1,0 +1,218 @@
+table renewable_energy
+	lineageTag: 899bc272-b776-4809-99b1-c400d5889af3
+
+	column financial_year
+		dataType: string
+		lineageTag: 4bf6d56a-e001-4d2c-9de5-6ea57a7c0b8c
+		summarizeBy: none
+		sourceColumn: financial_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_end_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a1e1476-8c5f-44c4-9974-d9986805d8dc
+		summarizeBy: sum
+		sourceColumn: fy_end_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column renewable_capacity_mw
+		dataType: double
+		lineageTag: 54f3520b-ed79-4fc0-82a4-ce0a804b6037
+		summarizeBy: sum
+		sourceColumn: renewable_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column solar_capacity_mw
+		dataType: double
+		lineageTag: c770dee9-55ab-46a2-823a-eecb20f6a6c0
+		summarizeBy: sum
+		sourceColumn: solar_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column wind_capacity_mw
+		dataType: double
+		lineageTag: affb6eb7-1a71-4b64-a86b-6b897a7133a8
+		summarizeBy: sum
+		sourceColumn: wind_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column hydro_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: e866f228-e51f-4427-9fda-3d8e6601ca41
+		summarizeBy: sum
+		sourceColumn: hydro_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column small_hydro_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: df85ca05-a6cc-4b99-858b-a7663fd89489
+		summarizeBy: sum
+		sourceColumn: small_hydro_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column renewable_gen_mu
+		dataType: double
+		lineageTag: 3e1adf75-3e9a-4b70-a3e4-1387709f00be
+		summarizeBy: sum
+		sourceColumn: renewable_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column solar_gen_mu
+		dataType: double
+		lineageTag: bdf41fcc-5f5c-4188-bfee-d81e8ea0efff
+		summarizeBy: sum
+		sourceColumn: solar_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column wind_gen_mu
+		dataType: double
+		lineageTag: a6a50aae-eb85-46c7-8272-2939d4c0280c
+		summarizeBy: sum
+		sourceColumn: wind_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column hydro_gen_mu
+		dataType: double
+		lineageTag: fe756978-7356-4141-9452-49c8200fd0a3
+		summarizeBy: sum
+		sourceColumn: hydro_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column small_hydro_gen_mu
+		dataType: double
+		lineageTag: 378bf684-8dde-428d-97a2-5d5e27098a00
+		summarizeBy: sum
+		sourceColumn: small_hydro_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column renewable_cap_share_pct
+		dataType: double
+		lineageTag: fd9b4ddc-b26e-42f9-a177-97d5b1838de1
+		summarizeBy: sum
+		sourceColumn: renewable_cap_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column renewable_gen_share_pct
+		dataType: double
+		lineageTag: 09d9062f-0e7c-4234-99dc-509e98d8b557
+		summarizeBy: sum
+		sourceColumn: renewable_gen_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column re_capacity_yoy_pct
+		dataType: double
+		lineageTag: e99b4153-4a82-4d3b-b251-8b94eb6f4961
+		summarizeBy: sum
+		sourceColumn: re_capacity_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column re_generation_yoy_pct
+		dataType: double
+		lineageTag: 8e79dc11-3af4-402e-903b-05c58c8ead0b
+		summarizeBy: sum
+		sourceColumn: re_generation_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column solar_share_of_re_cap_pct
+		dataType: double
+		lineageTag: 21902824-bf54-452f-a4f5-aaebbfebd748
+		summarizeBy: sum
+		sourceColumn: solar_share_of_re_cap_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column solar_share_of_re_gen_pct
+		dataType: double
+		lineageTag: 5f570d88-7772-413e-9850-d962ab52696e
+		summarizeBy: sum
+		sourceColumn: solar_share_of_re_gen_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column solar_cuf_pct
+		dataType: double
+		lineageTag: 0cc200a3-72e8-4733-be0d-84f186d7dacf
+		summarizeBy: sum
+		sourceColumn: solar_cuf_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column wind_cuf_pct
+		dataType: double
+		lineageTag: 44970f87-5647-4a8f-bd6c-758e7164ec8a
+		summarizeBy: sum
+		sourceColumn: wind_cuf_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column data_type
+		dataType: string
+		lineageTag: b438cb04-baa7-4fda-aa35-353bee326b45
+		summarizeBy: none
+		sourceColumn: data_type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition renewable_energy = m
+		mode: import
+		source =
+				let
+				    Source = Python.Execute("import pathlib#(lf)import pandas as pd#(lf)#(lf)p = pathlib.Path(r""D:\Portfolio_Projects\NTPC_Complete_Data_Analytics_Project\NTPC-Data-Analytics\data\processed"")#(lf)#(lf)ntpc_financials = pd.read_csv(p / ""ntpc_financials_clean.csv"")#(lf)installed_capacity = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)power_generation = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)renewable_energy = pd.read_csv(p / ""ntpc_renewable_clean.csv"")#(lf)operational_kpis = pd.read_csv(p / ""ntpc_operational_kpis_clean.csv"")#(lf)fuel_consumption = pd.read_csv(p / ""ntpc_fuel_clean.csv"")#(lf)plant_details = pd.read_csv(p / ""ntpc_plants_clean.csv"")#(lf)plant_performance_sample = pd.read_csv(p / ""plant_performance_clean.csv"")"),
+				    renewable_energy1 = Source{[Name="renewable_energy"]}[Value],
+				    #"Changed Type" = Table.TransformColumnTypes(renewable_energy1,{{"financial_year", type text}, {"fy_end_year", Int64.Type}, {"renewable_capacity_mw", type number}, {"solar_capacity_mw", type number}, {"wind_capacity_mw", type number}, {"hydro_capacity_mw", Int64.Type}, {"small_hydro_capacity_mw", Int64.Type}, {"renewable_gen_mu", type number}, {"solar_gen_mu", type number}, {"wind_gen_mu", type number}, {"hydro_gen_mu", type number}, {"small_hydro_gen_mu", type number}, {"renewable_cap_share_pct", type number}, {"renewable_gen_share_pct", type number}, {"re_capacity_yoy_pct", type number}, {"re_generation_yoy_pct", type number}, {"solar_share_of_re_cap_pct", type number}, {"solar_share_of_re_gen_pct", type number}, {"solar_cuf_pct", type number}, {"wind_cuf_pct", type number}, {"data_type", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

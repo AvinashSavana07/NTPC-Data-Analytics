@@ -8,3 +8,5 @@ Thumbs.db
 *.tmp
 ~$*.xlsx
 ~$*.pptx
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

@@ -1,0 +1,226 @@
+table ntpc_financials
+	lineageTag: fdf336ee-95c9-4e8b-8609-a8db21590902
+
+	column financial_year
+		dataType: string
+		lineageTag: 0fba1c5e-e67b-4902-9b3f-9e6712a0a492
+		summarizeBy: none
+		sourceColumn: financial_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_end_year
+		dataType: int64
+		formatString: 0
+		lineageTag: c668b5d4-bec8-4957-b788-017eaca08ea4
+		summarizeBy: sum
+		sourceColumn: fy_end_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column revenue_cr
+		dataType: double
+		lineageTag: 00e8f179-d070-4145-8312-c11f7f799695
+		summarizeBy: sum
+		sourceColumn: revenue_cr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column operating_profit_cr
+		dataType: double
+		lineageTag: 6ec95719-46b2-4ff4-8664-8815a7bea9e4
+		summarizeBy: sum
+		sourceColumn: operating_profit_cr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column net_profit_cr
+		dataType: double
+		lineageTag: a15d659d-51d0-4d12-ae2d-a48f7d5eb9da
+		summarizeBy: sum
+		sourceColumn: net_profit_cr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column net_worth_cr
+		dataType: double
+		lineageTag: 9ab88677-642f-4670-9888-8846ab2af0a5
+		summarizeBy: sum
+		sourceColumn: net_worth_cr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fixed_assets_cr
+		dataType: double
+		lineageTag: d6e1fe74-d037-42f5-9de4-3e80e228561a
+		summarizeBy: sum
+		sourceColumn: fixed_assets_cr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_debt_cr
+		dataType: double
+		lineageTag: cb0eae4a-cd94-4e1d-860e-d71aa9827817
+		summarizeBy: sum
+		sourceColumn: total_debt_cr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column group_pat_ar_cr
+		dataType: int64
+		formatString: 0
+		lineageTag: 3b0c1a34-b174-4269-b3f8-456048acc113
+		summarizeBy: sum
+		sourceColumn: group_pat_ar_cr
+
+		annotation SummarizationSetBy = Automatic
+
+	column group_ebitda_ar_cr
+		dataType: int64
+		formatString: 0
+		lineageTag: 98378aaf-ac6d-4974-a953-cd2a0460d8d8
+		summarizeBy: sum
+		sourceColumn: group_ebitda_ar_cr
+
+		annotation SummarizationSetBy = Automatic
+
+	column dividend_per_share_inr
+		dataType: double
+		lineageTag: 60413b92-16d3-494b-938a-954456edf4fc
+		summarizeBy: sum
+		sourceColumn: dividend_per_share_inr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column source_url
+		dataType: string
+		lineageTag: 7007a8d7-2041-4043-a061-b4e400af368f
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_type
+		dataType: string
+		lineageTag: 2f03e3be-fc13-447a-9845-35657ad7884e
+		summarizeBy: none
+		sourceColumn: data_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column operating_expenses_cr
+		dataType: double
+		lineageTag: 58c86c3e-8d27-431f-80e0-293c5cacc022
+		summarizeBy: sum
+		sourceColumn: operating_expenses_cr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ebitda_margin_pct
+		dataType: double
+		lineageTag: 3636006c-37c1-45d2-a8be-bdf7008891a4
+		summarizeBy: sum
+		sourceColumn: ebitda_margin_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column net_profit_margin_pct
+		dataType: double
+		lineageTag: 0fe58712-83e7-4da2-a43d-f0c8d00f1afa
+		summarizeBy: sum
+		sourceColumn: net_profit_margin_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column roe_pct
+		dataType: double
+		lineageTag: a6ce45c2-db19-45aa-86d9-b53ae648a440
+		summarizeBy: sum
+		sourceColumn: roe_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column debt_to_equity
+		dataType: double
+		lineageTag: a9edf35b-8d46-40da-9362-6a4654fe4021
+		summarizeBy: sum
+		sourceColumn: debt_to_equity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column revenue_yoy_pct
+		dataType: double
+		lineageTag: 587ba9b9-0d79-4df0-8b5a-7ae13cb3f83f
+		summarizeBy: sum
+		sourceColumn: revenue_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ebitda_yoy_pct
+		dataType: double
+		lineageTag: aa644615-f837-4031-b6d8-02639b7c9ce9
+		summarizeBy: sum
+		sourceColumn: ebitda_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column net_profit_yoy_pct
+		dataType: double
+		lineageTag: 6f673503-440a-4774-a30d-4212dda21e2e
+		summarizeBy: sum
+		sourceColumn: net_profit_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column asset_turnover
+		dataType: double
+		lineageTag: b506f3e1-f2e1-4bdd-a1f1-e95029d3fc77
+		summarizeBy: sum
+		sourceColumn: asset_turnover
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition ntpc_financials = m
+		mode: import
+		source =
+				let
+				    Source = Python.Execute("import pathlib#(lf)import pandas as pd#(lf)#(lf)p = pathlib.Path(r""D:\Portfolio_Projects\NTPC_Complete_Data_Analytics_Project\NTPC-Data-Analytics\data\processed"")#(lf)#(lf)ntpc_financials = pd.read_csv(p / ""ntpc_financials_clean.csv"")#(lf)installed_capacity = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)power_generation = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)renewable_energy = pd.read_csv(p / ""ntpc_renewable_clean.csv"")#(lf)operational_kpis = pd.read_csv(p / ""ntpc_operational_kpis_clean.csv"")#(lf)fuel_consumption = pd.read_csv(p / ""ntpc_fuel_clean.csv"")#(lf)plant_details = pd.read_csv(p / ""ntpc_plants_clean.csv"")#(lf)plant_performance_sample = pd.read_csv(p / ""plant_performance_clean.csv"")"),
+				    ntpc_financials1 = Source{[Name="ntpc_financials"]}[Value],
+				    #"Changed Type" = Table.TransformColumnTypes(ntpc_financials1,{{"financial_year", type text}, {"fy_end_year", Int64.Type}, {"revenue_cr", type number}, {"operating_profit_cr", type number}, {"net_profit_cr", type number}, {"net_worth_cr", type number}, {"fixed_assets_cr", type number}, {"total_debt_cr", type number}, {"group_pat_ar_cr", Int64.Type}, {"group_ebitda_ar_cr", Int64.Type}, {"dividend_per_share_inr", type number}, {"source_url", type text}, {"data_type", type text}, {"operating_expenses_cr", type number}, {"ebitda_margin_pct", type number}, {"net_profit_margin_pct", type number}, {"roe_pct", type number}, {"debt_to_equity", type number}, {"revenue_yoy_pct", type number}, {"ebitda_yoy_pct", type number}, {"net_profit_yoy_pct", type number}, {"asset_turnover", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,144 @@
+table operational_kpis
+	lineageTag: d99809a3-6e64-4a0b-b9f6-bc5cc24ac4dd
+
+	column financial_year
+		dataType: string
+		lineageTag: 2dcc07c0-45ea-444e-b22e-53947b5a8cc5
+		summarizeBy: none
+		sourceColumn: financial_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_end_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e7dc372-db3a-4ee8-9ea7-811e8ecbcd50
+		summarizeBy: sum
+		sourceColumn: fy_end_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column ntpc_coal_plf_pct
+		dataType: double
+		lineageTag: 307db073-7fc7-4af8-9778-16563284d5b3
+		summarizeBy: sum
+		sourceColumn: ntpc_coal_plf_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column all_india_coal_plf_pct
+		dataType: double
+		lineageTag: 66279aae-7311-4202-ae41-dcf46952737f
+		summarizeBy: sum
+		sourceColumn: all_india_coal_plf_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column coal_paf_pct
+		dataType: double
+		lineageTag: 42525756-4678-42a0-9218-a2b4573b6af7
+		summarizeBy: sum
+		sourceColumn: coal_paf_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column trade_receivables_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 9735ead9-069b-40a8-adb9-bbb5582abba0
+		summarizeBy: sum
+		sourceColumn: trade_receivables_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column group_employees
+		dataType: int64
+		formatString: 0
+		lineageTag: 5731714a-a960-4ff7-b6cd-31584ae54bcd
+		summarizeBy: sum
+		sourceColumn: group_employees
+
+		annotation SummarizationSetBy = Automatic
+
+	column men_employees
+		dataType: int64
+		formatString: 0
+		lineageTag: 96509cde-e0f4-420f-94e6-0a93f7e6fc25
+		summarizeBy: sum
+		sourceColumn: men_employees
+
+		annotation SummarizationSetBy = Automatic
+
+	column women_employees
+		dataType: int64
+		formatString: 0
+		lineageTag: 6bbf9782-bee5-4c42-9595-96f5645573fe
+		summarizeBy: sum
+		sourceColumn: women_employees
+
+		annotation SummarizationSetBy = Automatic
+
+	column biomass_cofired_lakh_mt
+		dataType: double
+		lineageTag: d8864134-be13-4462-9498-559decfd301d
+		summarizeBy: sum
+		sourceColumn: biomass_cofired_lakh_mt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column data_type
+		dataType: string
+		lineageTag: 04b2f797-5fdf-486e-8b09-0718cac0f80a
+		summarizeBy: none
+		sourceColumn: data_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url
+		dataType: string
+		lineageTag: b9cd78c4-0772-4c28-9a6a-34fb34232169
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column plf_spread_vs_india_pct
+		dataType: double
+		lineageTag: 8e6eb7bb-6d5d-4753-9739-ed2c962f100b
+		summarizeBy: sum
+		sourceColumn: plf_spread_vs_india_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column women_workforce_pct
+		dataType: double
+		lineageTag: 30fb3fc2-12f7-4192-b9ed-e7bd3f519172
+		summarizeBy: sum
+		sourceColumn: women_workforce_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition operational_kpis = m
+		mode: import
+		source =
+				let
+				    Source = Python.Execute("import pathlib#(lf)import pandas as pd#(lf)#(lf)p = pathlib.Path(r""D:\Portfolio_Projects\NTPC_Complete_Data_Analytics_Project\NTPC-Data-Analytics\data\processed"")#(lf)#(lf)ntpc_financials = pd.read_csv(p / ""ntpc_financials_clean.csv"")#(lf)installed_capacity = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)power_generation = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)renewable_energy = pd.read_csv(p / ""ntpc_renewable_clean.csv"")#(lf)operational_kpis = pd.read_csv(p / ""ntpc_operational_kpis_clean.csv"")#(lf)fuel_consumption = pd.read_csv(p / ""ntpc_fuel_clean.csv"")#(lf)plant_details = pd.read_csv(p / ""ntpc_plants_clean.csv"")#(lf)plant_performance_sample = pd.read_csv(p / ""plant_performance_clean.csv"")"),
+				    operational_kpis1 = Source{[Name="operational_kpis"]}[Value],
+				    #"Changed Type" = Table.TransformColumnTypes(operational_kpis1,{{"financial_year", type text}, {"fy_end_year", Int64.Type}, {"ntpc_coal_plf_pct", type number}, {"all_india_coal_plf_pct", type number}, {"coal_paf_pct", type number}, {"trade_receivables_days", Int64.Type}, {"group_employees", Int64.Type}, {"men_employees", Int64.Type}, {"women_employees", Int64.Type}, {"biomass_cofired_lakh_mt", type number}, {"data_type", type text}, {"source_url", type text}, {"plf_spread_vs_india_pct", type number}, {"women_workforce_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "NTPC_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "dbcf62b2-e25e-468f-98ad-b4c40da85769"
+  }
+}

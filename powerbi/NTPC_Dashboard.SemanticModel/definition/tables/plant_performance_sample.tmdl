@@ -1,0 +1,139 @@
+table plant_performance_sample
+	lineageTag: 009888bd-8bab-4198-974a-ad98e02ce53e
+
+	column financial_year
+		dataType: string
+		lineageTag: 1d6ba7a8-1f16-425b-b1cb-1b779476504b
+		summarizeBy: none
+		sourceColumn: financial_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_end_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d636710-b096-4f5e-86f7-4be6b892136a
+		summarizeBy: none
+		sourceColumn: fy_end_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column plant_id
+		dataType: string
+		lineageTag: e6433079-8059-4403-bd5e-d93bcbae6c41
+		summarizeBy: none
+		sourceColumn: plant_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column station_name
+		dataType: string
+		lineageTag: 30f5106a-f7a8-418a-a22a-fd67f17d0327
+		summarizeBy: none
+		sourceColumn: station_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		lineageTag: 9872337b-84ba-4e6b-bf90-f8b001ba098d
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column commissioned_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: 7cf48662-6099-461c-8add-a3021a7eb28a
+		summarizeBy: sum
+		sourceColumn: commissioned_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column station_tier
+		dataType: string
+		lineageTag: 016d5a74-8eb3-4f35-9d1e-d3da88209352
+		summarizeBy: none
+		sourceColumn: station_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column plf_pct
+		dataType: double
+		lineageTag: 9b8fc554-3bb8-4767-ab91-fe7fe418bf8e
+		summarizeBy: sum
+		sourceColumn: plf_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column paf_pct
+		dataType: double
+		lineageTag: 28e0498e-ad28-44f0-94fe-266e84c712e1
+		summarizeBy: sum
+		sourceColumn: paf_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gross_generation_mu
+		dataType: double
+		lineageTag: 3e70fa60-eda2-48ce-8980-0376b9403b16
+		summarizeBy: sum
+		sourceColumn: gross_generation_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column net_generation_mu
+		dataType: double
+		lineageTag: 058f5ca0-c995-4da3-b2fa-4de0840947ef
+		summarizeBy: sum
+		sourceColumn: net_generation_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column aux_consumption_pct
+		dataType: double
+		lineageTag: d8f5c59e-a6a4-4d5d-bddf-30b66b27ef26
+		summarizeBy: sum
+		sourceColumn: aux_consumption_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column data_type
+		dataType: string
+		lineageTag: 6b1c7f3b-af0d-4207-9110-8d0370668889
+		summarizeBy: none
+		sourceColumn: data_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 9c63b2d6-0937-415c-8f51-96e192f60473
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition plant_performance_sample = m
+		mode: import
+		source =
+				let
+				    Source = Python.Execute("import pathlib#(lf)import pandas as pd#(lf)#(lf)p = pathlib.Path(r""D:\Portfolio_Projects\NTPC_Complete_Data_Analytics_Project\NTPC-Data-Analytics\data\processed"")#(lf)#(lf)ntpc_financials = pd.read_csv(p / ""ntpc_financials_clean.csv"")#(lf)installed_capacity = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)power_generation = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)renewable_energy = pd.read_csv(p / ""ntpc_renewable_clean.csv"")#(lf)operational_kpis = pd.read_csv(p / ""ntpc_operational_kpis_clean.csv"")#(lf)fuel_consumption = pd.read_csv(p / ""ntpc_fuel_clean.csv"")#(lf)plant_details = pd.read_csv(p / ""ntpc_plants_clean.csv"")#(lf)plant_performance_sample = pd.read_csv(p / ""plant_performance_clean.csv"")"),
+				    plant_performance_sample1 = Source{[Name="plant_performance_sample"]}[Value],
+				    #"Changed Type" = Table.TransformColumnTypes(plant_performance_sample1,{{"financial_year", type text}, {"fy_end_year", Int64.Type}, {"plant_id", type text}, {"station_name", type text}, {"state", type text}, {"commissioned_capacity_mw", Int64.Type}, {"station_tier", type text}, {"plf_pct", type number}, {"paf_pct", type number}, {"gross_generation_mu", type number}, {"net_generation_mu", type number}, {"aux_consumption_pct", type number}, {"data_type", type text}, {"region", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

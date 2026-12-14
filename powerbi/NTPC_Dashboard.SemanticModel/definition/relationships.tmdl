@@ -1,0 +1,54 @@
+relationship AutoDetected_5584efd8-0e5d-4258-861f-23a720b515ee
+	fromColumn: plant_performance_sample.plant_id
+	toColumn: plant_details.plant_id
+
+relationship 6e6d0a6e-e86c-4509-be48-e7bac1247cc1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: calendar.fy_start_date
+	toColumn: LocalDateTable_69f136e5-e39f-4b27-affd-fe7c4d92ed0d.Date
+
+relationship f021a6dc-0ab7-4214-a858-06b05239c9d9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: calendar.fy_end_date
+	toColumn: LocalDateTable_5474957e-c762-42b3-9668-c98c5320480a.Date
+
+relationship AutoDetected_2b12518c-b294-4b58-994b-75f7f8c05455
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: calendar.financial_year
+	toColumn: ntpc_financials.financial_year
+
+relationship AutoDetected_4141b937-5819-4781-94cd-7e4bfdd8e6c4
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: calendar.financial_year
+	toColumn: operational_kpis.financial_year
+
+relationship AutoDetected_3eb3ee43-906d-4829-92d9-d32a049cb523
+	fromColumn: plant_performance_sample.fy_end_year
+	toColumn: calendar.fy_end_year
+
+relationship 7fc1b68d-50f7-81f3-bb07-aff99f683b02
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: calendar.financial_year
+	toColumn: installed_capacity.financial_year
+
+relationship 705e2b9f-a306-69b6-e72a-d1e091c14bea
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: calendar.financial_year
+	toColumn: power_generation.financial_year
+
+relationship 3754b069-5e69-a00e-1abe-a82ce870eea1
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: calendar.financial_year
+	toColumn: renewable_energy.financial_year
+
+relationship 037e3611-63c8-fe42-f5f8-81d9bc787f5a
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: calendar.financial_year
+	toColumn: fuel_consumption.financial_year
+

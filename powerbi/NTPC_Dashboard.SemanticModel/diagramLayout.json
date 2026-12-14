@@ -1,0 +1,151 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 1376,
+        "y": 28.799999237060547
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1369.2351466571574,
+            "y": 424.47544411307405
+          },
+          "nodeIndex": "fuel_consumption",
+          "nodeLineageTag": "575e842b-200c-4b24-a9a9-81b0c31c7aa0",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1084.6356816645937,
+            "y": 303.7223151770101
+          },
+          "nodeIndex": "installed_capacity",
+          "nodeLineageTag": "9402decc-b4fb-4171-b92d-4e417667bf17",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 718.41698113446182,
+            "y": 303.73553308161627
+          },
+          "nodeIndex": "ntpc_financials",
+          "nodeLineageTag": "fdf336ee-95c9-4e8b-8609-a8db21590902",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1593.3786381904144,
+            "y": 74.1047633468155
+          },
+          "nodeIndex": "operational_kpis",
+          "nodeLineageTag": "d99809a3-6e64-4a0b-b9f6-bc5cc24ac4dd",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": -45.585584156065465
+          },
+          "nodeIndex": "plant_details",
+          "nodeLineageTag": "8a0a072c-2979-4772-b3af-6fb81a981db9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.6522942747863,
+            "y": 303.82575322303705
+          },
+          "nodeIndex": "plant_performance_sample",
+          "nodeLineageTag": "009888bd-8bab-4198-974a-ad98e02ce53e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 556.05690278281645,
+            "y": -50
+          },
+          "nodeIndex": "power_generation",
+          "nodeLineageTag": "48bc8632-69a9-4a62-9b44-f98fbd2d54ed",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 842.60530838579962,
+            "y": -49.9504739543454
+          },
+          "nodeIndex": "renewable_energy",
+          "nodeLineageTag": "899bc272-b776-4809-99b1-c400d5889af3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1827.3786381904144,
+            "y": 275.237722056537
+          },
+          "nodeIndex": "calendar",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2061.3786381904147,
+            "y": 335.237722056537
+          },
+          "nodeIndex": "KPI Measures",
+          "nodeLineageTag": "37b98554-2c76-4317-8942-e4730105c14f",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

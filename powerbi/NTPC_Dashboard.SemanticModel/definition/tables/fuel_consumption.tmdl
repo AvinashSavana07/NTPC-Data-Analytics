@@ -1,0 +1,128 @@
+table fuel_consumption
+	lineageTag: 575e842b-200c-4b24-a9a9-81b0c31c7aa0
+
+	column financial_year
+		dataType: string
+		lineageTag: 80a3f857-d06f-435b-870e-47770fd52a49
+		summarizeBy: none
+		sourceColumn: financial_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_end_year
+		dataType: int64
+		formatString: 0
+		lineageTag: d9e2170f-a786-4db9-93dc-ce0644c47f9a
+		summarizeBy: sum
+		sourceColumn: fy_end_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column domestic_acq_mmt
+		dataType: double
+		lineageTag: 4e5f5973-2b6f-47be-ac8e-f94a2e207481
+		summarizeBy: sum
+		sourceColumn: domestic_acq_mmt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column captive_and_others_mmt
+		dataType: double
+		lineageTag: f33b9a71-4bbc-458c-829b-c3c0221d55b3
+		summarizeBy: sum
+		sourceColumn: captive_and_others_mmt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column imported_coal_mmt
+		dataType: double
+		lineageTag: b157cabb-c4a8-4a7f-a8fc-3cbb53f8a284
+		summarizeBy: sum
+		sourceColumn: imported_coal_mmt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column captive_mine_production_mmt
+		dataType: double
+		lineageTag: ba5dfa6b-157e-4813-93eb-ac38b9ca561f
+		summarizeBy: sum
+		sourceColumn: captive_mine_production_mmt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column data_type
+		dataType: string
+		lineageTag: dbfc8f9a-6f83-4e5b-8790-fd81fff19c7b
+		summarizeBy: none
+		sourceColumn: data_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url
+		dataType: string
+		lineageTag: a2b58282-3526-4b23-afe6-35e11dfae94a
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_coal_receipt_mmt
+		dataType: double
+		lineageTag: e5b6c4b2-255d-48f2-8e46-16a9443d1a45
+		summarizeBy: sum
+		sourceColumn: total_coal_receipt_mmt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column captive_share_pct
+		dataType: double
+		lineageTag: 3ce01dd5-5299-4ed1-b5ab-929d9783d840
+		summarizeBy: sum
+		sourceColumn: captive_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column imported_share_pct
+		dataType: double
+		lineageTag: 1679f9a5-1bea-4743-922b-d1f1a013df10
+		summarizeBy: sum
+		sourceColumn: imported_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column captive_prod_yoy_pct
+		dataType: double
+		lineageTag: 0ad7c0e5-6926-4b3b-a4ac-107ac6f72eba
+		summarizeBy: sum
+		sourceColumn: captive_prod_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fuel_consumption = m
+		mode: import
+		source =
+				let
+				    Source = Python.Execute("import pathlib#(lf)import pandas as pd#(lf)#(lf)p = pathlib.Path(r""D:\Portfolio_Projects\NTPC_Complete_Data_Analytics_Project\NTPC-Data-Analytics\data\processed"")#(lf)#(lf)ntpc_financials = pd.read_csv(p / ""ntpc_financials_clean.csv"")#(lf)installed_capacity = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)power_generation = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)renewable_energy = pd.read_csv(p / ""ntpc_renewable_clean.csv"")#(lf)operational_kpis = pd.read_csv(p / ""ntpc_operational_kpis_clean.csv"")#(lf)fuel_consumption = pd.read_csv(p / ""ntpc_fuel_clean.csv"")#(lf)plant_details = pd.read_csv(p / ""ntpc_plants_clean.csv"")#(lf)plant_performance_sample = pd.read_csv(p / ""plant_performance_clean.csv"")"),
+				    fuel_consumption1 = Source{[Name="fuel_consumption"]}[Value],
+				    #"Changed Type" = Table.TransformColumnTypes(fuel_consumption1,{{"financial_year", type text}, {"fy_end_year", Int64.Type}, {"domestic_acq_mmt", type number}, {"captive_and_others_mmt", type number}, {"imported_coal_mmt", type number}, {"captive_mine_production_mmt", type number}, {"data_type", type text}, {"source_url", type text}, {"total_coal_receipt_mmt", type number}, {"captive_share_pct", type number}, {"imported_share_pct", type number}, {"captive_prod_yoy_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

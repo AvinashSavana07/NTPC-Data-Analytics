@@ -1,0 +1,96 @@
+table plant_details
+	lineageTag: 8a0a072c-2979-4772-b3af-6fb81a981db9
+
+	column plant_id
+		dataType: string
+		lineageTag: 8aff758e-92d3-42e4-b29c-76d0b2658299
+		summarizeBy: none
+		sourceColumn: plant_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column station_name
+		dataType: string
+		lineageTag: 95affd1c-5cf6-433f-9804-a0d220c9e738
+		summarizeBy: none
+		sourceColumn: station_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column ownership_type
+		dataType: string
+		lineageTag: 782ab44a-d6f2-4a8b-b5be-0b02e5f83e36
+		summarizeBy: none
+		sourceColumn: ownership_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity
+		dataType: string
+		lineageTag: 5c1349e2-a27b-4ac9-9650-0c6a1199fbd0
+		summarizeBy: none
+		sourceColumn: entity
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		lineageTag: 3eab2b71-bf22-412e-9bfe-6ba74cc927a7
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column commissioned_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: d5353a50-7a1f-4d14-b16c-d0e2c0093cb8
+		summarizeBy: none
+		sourceColumn: commissioned_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column energy_source
+		dataType: string
+		lineageTag: ae383632-0e26-419d-817c-929d2b67e546
+		summarizeBy: none
+		sourceColumn: energy_source
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_type
+		dataType: string
+		lineageTag: 276a3ac8-1081-4c5d-8aa8-777201197b17
+		summarizeBy: none
+		sourceColumn: data_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url
+		dataType: string
+		lineageTag: 2387b254-6e59-4ae5-8e1a-3aab2dff525f
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 21aa2031-3bc9-46ec-9e93-4e58d66722b8
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition plant_details = m
+		mode: import
+		source =
+				let
+				    Source = Python.Execute("import pathlib#(lf)import pandas as pd#(lf)#(lf)p = pathlib.Path(r""D:\Portfolio_Projects\NTPC_Complete_Data_Analytics_Project\NTPC-Data-Analytics\data\processed"")#(lf)#(lf)ntpc_financials = pd.read_csv(p / ""ntpc_financials_clean.csv"")#(lf)installed_capacity = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)power_generation = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)renewable_energy = pd.read_csv(p / ""ntpc_renewable_clean.csv"")#(lf)operational_kpis = pd.read_csv(p / ""ntpc_operational_kpis_clean.csv"")#(lf)fuel_consumption = pd.read_csv(p / ""ntpc_fuel_clean.csv"")#(lf)plant_details = pd.read_csv(p / ""ntpc_plants_clean.csv"")#(lf)plant_performance_sample = pd.read_csv(p / ""plant_performance_clean.csv"")"),
+				    plant_details1 = Source{[Name="plant_details"]}[Value],
+				    #"Changed Type" = Table.TransformColumnTypes(plant_details1,{{"plant_id", type text}, {"station_name", type text}, {"ownership_type", type text}, {"entity", type text}, {"state", type text}, {"commissioned_capacity_mw", Int64.Type}, {"energy_source", type text}, {"data_type", type text}, {"source_url", type text}, {"region", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

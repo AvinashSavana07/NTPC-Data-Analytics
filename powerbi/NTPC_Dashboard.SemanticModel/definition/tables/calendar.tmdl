@@ -1,0 +1,83 @@
+table calendar
+	lineageTag: d879d0e0-8c3f-4323-bd8c-c6cabbf1e99d
+
+	column financial_year
+		dataType: string
+		lineageTag: 00fb6bd3-e16a-4346-9b88-c921445384cb
+		summarizeBy: none
+		sourceColumn: financial_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_end_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ec9ee78-2dea-4469-b32f-fd1ec2c7d34a
+		summarizeBy: none
+		sourceColumn: fy_end_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_start_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5c18af09-049f-4e9f-8dbb-f709038704e8
+		summarizeBy: none
+		sourceColumn: fy_start_date
+
+		variation Variation
+			isDefault
+			relationship: 6e6d0a6e-e86c-4509-be48-e7bac1247cc1
+			defaultHierarchy: LocalDateTable_69f136e5-e39f-4b27-affd-fe7c4d92ed0d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fy_end_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 53b134e4-859c-4a33-999a-8a57fd961ee5
+		summarizeBy: none
+		sourceColumn: fy_end_date
+
+		variation Variation
+			isDefault
+			relationship: f021a6dc-0ab7-4214-a858-06b05239c9d9
+			defaultHierarchy: LocalDateTable_5474957e-c762-42b3-9668-c98c5320480a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column period_label
+		dataType: string
+		lineageTag: 1da444b2-a903-418c-ae6e-eb6c6fb5407f
+		summarizeBy: none
+		sourceColumn: period_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_post_covid
+		dataType: int64
+		formatString: 0
+		lineageTag: a68eeeff-0c46-4f00-bc59-9d2bc928fa7e
+		summarizeBy: sum
+		sourceColumn: is_post_covid
+
+		annotation SummarizationSetBy = Automatic
+
+	partition calendar = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("D:\Portfolio_Projects\NTPC_Complete_Data_Analytics_Project\NTPC-Data-Analytics\data\processed\calendar_dim.csv"), [Delimiter = ",", Columns = 6, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"financial_year", type text}, {"fy_end_year", Int64.Type}, {"fy_start_date", type date}, {"fy_end_date", type date}, {"period_label", type text}, {"is_post_covid", Int64.Type}})
+				in
+				  #"Changed column type"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

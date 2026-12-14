@@ -1,0 +1,142 @@
+table 'KPI Measures'
+	lineageTag: 37b98554-2c76-4317-8942-e4730105c14f
+
+	measure 'Total Revenue (Cr)' = SUM(ntpc_financials[revenue_cr])
+		lineageTag: f210797c-0d6d-49c7-bc70-bd93d5456862
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total EBITDA (Cr)' = SUM(ntpc_financials[operating_profit_cr])
+		lineageTag: 75202690-e254-4c4a-8d22-6016f190e228
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Net Profit (Cr)' = SUM(ntpc_financials[net_profit_cr])
+		lineageTag: a2a0eeae-ef50-4e22-94b0-48997b6d4b41
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Latest Installed Capacity (MW)' =
+			
+			CALCULATE(
+			    MAX(installed_capacity[total_capacity_mw]),
+			    LASTNONBLANK('calendar'[fy_end_year], MAX(installed_capacity[total_capacity_mw]))
+			)
+		lineageTag: e4ab2ca3-afad-4fc9-8874-01130e63d945
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Latest Installed Capacity (GW)' = DIVIDE([Latest Installed Capacity (MW)], 1000, 0)
+		lineageTag: e7de2aa2-ea0a-4af7-8310-04a72c5626f0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Renewable Capacity Share %' =
+			
+			DIVIDE(MAX(renewable_energy[renewable_capacity_mw]), [Latest Installed Capacity (MW)], 0)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 842c7a13-3b10-4cb0-813a-0f308228253c
+
+	measure 'EBITDA Margin %' = DIVIDE([Total EBITDA (Cr)], [Total Revenue (Cr)], 0)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 5baea6dc-799e-4329-b8a6-f468c14385d9
+
+	measure 'Total Gross Generation (BU)' = SUM(power_generation[total_gross_gen_bu])
+		lineageTag: 54d830ec-6a1d-47d2-ab12-e22dbab9fc96
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Net Generation (BU)' = SUM(power_generation[total_net_gen_bu])
+		lineageTag: 62c37715-e9ff-4cf3-90a4-1fce7293d38d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Auxiliary Consumption %' =
+			
+			DIVIDE(
+			    SUM(power_generation[total_gross_gen_mu]) - SUM(power_generation[total_net_gen_mu]),
+			    SUM(power_generation[total_gross_gen_mu]),
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 2726261f-d181-40dd-9264-e2abc9d9fc70
+
+	measure 'Renewable Generation (BU)' = DIVIDE(SUM(renewable_energy[renewable_gen_mu]), 1000, 0)
+		lineageTag: f4c45479-a977-4191-80df-9afb36355fbc
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'NTPC Coal PLF %' = AVERAGE(operational_kpis[ntpc_coal_plf_pct]) / 100
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: bbad25c1-ba8b-42b7-89f7-44bdb09b20e7
+
+	measure 'All-India Coal PLF %' = AVERAGE(operational_kpis[all_india_coal_plf_pct]) / 100
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 1409af7b-aa81-4342-be32-3a67e2a6067e
+
+	measure 'Net Profit Margin %' = DIVIDE([Total Net Profit (Cr)], [Total Revenue (Cr)], 0)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 33a43694-d577-4c73-b57b-aa7cb60e9206
+
+	measure 'Return on Equity (ROE) %' = DIVIDE([Total Net Profit (Cr)], AVERAGE(ntpc_financials[net_worth_cr]), 0)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 31236c5e-490b-429e-8c51-211c4dbe52bb
+
+	measure 'Debt to Equity Ratio' = DIVIDE(AVERAGE(ntpc_financials[total_debt_cr]), AVERAGE(ntpc_financials[net_worth_cr]), 0)
+		lineageTag: fdc12706-c551-4de9-bbeb-f96018e74e3f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Revenue YoY Growth %' =
+			
+			VAR CurrentRev = [Total Revenue (Cr)]
+			VAR PrevRev =
+			    CALCULATE(
+			        [Total Revenue (Cr)],
+			        FILTER(ALL('calendar'), 'calendar'[fy_end_year] = MAX('calendar'[fy_end_year]) - 1)
+			    )
+			RETURN DIVIDE(CurrentRev - PrevRev, PrevRev, BLANK())
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 718407ff-b8c8-49f9-a8c0-ddfe5bb00288
+
+	measure 'Renewable Capacity (GW)' = DIVIDE(MAX(renewable_energy[renewable_capacity_mw]), 1000, 0)
+		lineageTag: fcec83da-bb6c-499d-bbee-9c6526598346
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Solar Capacity (GW)' = DIVIDE(MAX(renewable_energy[solar_capacity_mw]), 1000, 0)
+		lineageTag: c01b7253-2b2f-4432-aa0f-f22d8efd2f0d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Progress to 60 GW Target %' = DIVIDE(MAX(renewable_energy[renewable_capacity_mw]), 60000, 0)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a78081d8-90a3-4a04-ba2d-bd3090edcbf7
+
+	measure 'Total Coal Stations' = COUNTROWS(plant_details)
+		formatString: 0
+		lineageTag: 837442b4-b984-490c-90be-6de73ef6312d
+
+	measure 'Total Coal Capacity (MW)' = SUM(plant_details[commissioned_capacity_mw])
+		formatString: 0
+		lineageTag: e9734a16-001e-480e-82bc-e89a8ebd2122
+
+	measure 'Avg Sample Plant PLF %' = AVERAGE(plant_performance_sample[plf_pct]) / 100
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 65777776-33a2-42a4-a32c-a9c44d4c9924
+
+	measure 'Largest Station (MW)' = MAX(plant_details[commissioned_capacity_mw])
+		formatString: 0
+		lineageTag: 821a1727-972d-46c1-8d99-a7a8d332116e
+
+	partition 'KPI Measures' = m
+		mode: import
+		source =
+				let
+				  Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+				in
+				  #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

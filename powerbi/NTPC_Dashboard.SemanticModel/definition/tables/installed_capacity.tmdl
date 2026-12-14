@@ -1,0 +1,353 @@
+table installed_capacity
+	lineageTag: 9402decc-b4fb-4171-b92d-4e417667bf17
+
+	column financial_year
+		dataType: string
+		lineageTag: a6125027-730b-40c3-9cfa-4fdab65fd2d3
+		summarizeBy: none
+		sourceColumn: financial_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_end_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 25bf123e-82de-454a-8f96-72c312f55e3f
+		summarizeBy: sum
+		sourceColumn: fy_end_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_capacity_mw
+		dataType: double
+		lineageTag: 7ed8631e-1b82-4f4b-941d-87eb87defbeb
+		summarizeBy: sum
+		sourceColumn: total_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column thermal_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: 3e7b992a-2b75-4752-a9c0-c5a76d5dbed5
+		summarizeBy: sum
+		sourceColumn: thermal_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column coal_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: c9155bbd-e1d3-46e9-b399-d45bf5665d39
+		summarizeBy: sum
+		sourceColumn: coal_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column gas_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: 4269ea2b-8475-4a09-9d85-78ce3eb9edcf
+		summarizeBy: sum
+		sourceColumn: gas_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column renewable_capacity_mw
+		dataType: double
+		lineageTag: 97638c75-62ed-43b9-93ae-ac3694bf2804
+		summarizeBy: sum
+		sourceColumn: renewable_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column hydro_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: 1b1c9b89-3bd5-4196-b388-f197c17b27b4
+		summarizeBy: sum
+		sourceColumn: hydro_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column small_hydro_capacity_mw
+		dataType: int64
+		formatString: 0
+		lineageTag: 22d52292-4e79-439f-bb22-9e21f45049ce
+		summarizeBy: sum
+		sourceColumn: small_hydro_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+	column wind_capacity_mw
+		dataType: double
+		lineageTag: 8a4bb382-7131-4070-afbb-e0997e842d12
+		summarizeBy: sum
+		sourceColumn: wind_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column solar_capacity_mw
+		dataType: double
+		lineageTag: 2d4d1a67-cbdd-494e-a968-b8850f95d297
+		summarizeBy: sum
+		sourceColumn: solar_capacity_mw
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_gross_gen_mu
+		dataType: double
+		lineageTag: 89cdc824-9343-49e2-9459-0b3472bc05ad
+		summarizeBy: sum
+		sourceColumn: total_gross_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_net_gen_mu
+		dataType: double
+		lineageTag: bd42fb03-0293-4f1d-8ac3-c0c6d90e32cf
+		summarizeBy: sum
+		sourceColumn: total_net_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column thermal_gen_mu
+		dataType: double
+		lineageTag: c33c2792-25fa-4c04-8a81-d5474df6f0f4
+		summarizeBy: sum
+		sourceColumn: thermal_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column coal_gen_mu
+		dataType: double
+		lineageTag: ae734981-63db-4239-a1c6-6177a3292f85
+		summarizeBy: sum
+		sourceColumn: coal_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gas_gen_mu
+		dataType: double
+		lineageTag: 4f8c49db-f906-4ab6-adf9-683753fa6852
+		summarizeBy: sum
+		sourceColumn: gas_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column renewable_gen_mu
+		dataType: double
+		lineageTag: 2d93430c-b793-4e2e-9eca-8d5c53aa10e1
+		summarizeBy: sum
+		sourceColumn: renewable_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column hydro_gen_mu
+		dataType: double
+		lineageTag: 4997e4b9-619d-4458-9082-a1503d928de5
+		summarizeBy: sum
+		sourceColumn: hydro_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column small_hydro_gen_mu
+		dataType: double
+		lineageTag: dce26f41-0ae9-4ef2-a155-176a0841788d
+		summarizeBy: sum
+		sourceColumn: small_hydro_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column wind_gen_mu
+		dataType: double
+		lineageTag: ff45a1f7-a13f-4443-a4b2-5cdd34508806
+		summarizeBy: sum
+		sourceColumn: wind_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column solar_gen_mu
+		dataType: double
+		lineageTag: 21c3d1c6-5fd8-41c9-9ffa-f8293562cea4
+		summarizeBy: sum
+		sourceColumn: solar_gen_mu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column data_type
+		dataType: string
+		lineageTag: ae84e3c7-3474-4a1d-bd82-ff22e7e99477
+		summarizeBy: none
+		sourceColumn: data_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url
+		dataType: string
+		lineageTag: e020bd92-44fe-4341-a97d-d77502f3c9e9
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_gross_gen_bu
+		dataType: double
+		lineageTag: 8bb46f91-6152-44ad-a2db-42ba116acdb1
+		summarizeBy: sum
+		sourceColumn: total_gross_gen_bu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_net_gen_bu
+		dataType: double
+		lineageTag: 9d981e1f-b1fc-4f8e-90f4-153fe6741862
+		summarizeBy: sum
+		sourceColumn: total_net_gen_bu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column aux_consumption_pct
+		dataType: double
+		lineageTag: bd176942-aa0d-42f8-84c3-e4ad56b611d9
+		summarizeBy: sum
+		sourceColumn: aux_consumption_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column renewable_cap_share_pct
+		dataType: double
+		lineageTag: 7ffc38c9-b071-4b72-8072-42c82ccf9544
+		summarizeBy: sum
+		sourceColumn: renewable_cap_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column thermal_cap_share_pct
+		dataType: double
+		lineageTag: 2a483cbb-454f-4a93-948b-636abceffbb6
+		summarizeBy: sum
+		sourceColumn: thermal_cap_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column renewable_gen_share_pct
+		dataType: double
+		lineageTag: 6d8ce332-4a45-4d7b-8b2c-c2d899159c64
+		summarizeBy: sum
+		sourceColumn: renewable_gen_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column thermal_gen_share_pct
+		dataType: double
+		lineageTag: 64a7e758-0580-4727-8142-5d9c06e4e278
+		summarizeBy: sum
+		sourceColumn: thermal_gen_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column implied_fleet_utilization_pct
+		dataType: double
+		lineageTag: 990f09ef-2951-41ca-96bd-957ce9e10df5
+		summarizeBy: sum
+		sourceColumn: implied_fleet_utilization_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column capacity_yoy_pct
+		dataType: double
+		lineageTag: 829bb3cd-b988-4d0b-a796-c3120afcd17d
+		summarizeBy: sum
+		sourceColumn: capacity_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column generation_yoy_pct
+		dataType: double
+		lineageTag: 8707cbed-6e93-418b-b804-998d52043967
+		summarizeBy: sum
+		sourceColumn: generation_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column re_capacity_yoy_pct
+		dataType: double
+		lineageTag: 4bb5cc5f-7622-4f9e-8a71-b4d035da588f
+		summarizeBy: sum
+		sourceColumn: re_capacity_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column re_generation_yoy_pct
+		dataType: double
+		lineageTag: a7d6c035-8800-48da-909b-59b26a2c4cca
+		summarizeBy: sum
+		sourceColumn: re_generation_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition installed_capacity = m
+		mode: import
+		source =
+				let
+				    Source = Python.Execute("import pathlib#(lf)import pandas as pd#(lf)#(lf)p = pathlib.Path(r""D:\Portfolio_Projects\NTPC_Complete_Data_Analytics_Project\NTPC-Data-Analytics\data\processed"")#(lf)#(lf)ntpc_financials = pd.read_csv(p / ""ntpc_financials_clean.csv"")#(lf)installed_capacity = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)power_generation = pd.read_csv(p / ""ntpc_generation_clean.csv"")#(lf)renewable_energy = pd.read_csv(p / ""ntpc_renewable_clean.csv"")#(lf)operational_kpis = pd.read_csv(p / ""ntpc_operational_kpis_clean.csv"")#(lf)fuel_consumption = pd.read_csv(p / ""ntpc_fuel_clean.csv"")#(lf)plant_details = pd.read_csv(p / ""ntpc_plants_clean.csv"")#(lf)plant_performance_sample = pd.read_csv(p / ""plant_performance_clean.csv"")"),
+				    installed_capacity1 = Source{[Name="installed_capacity"]}[Value],
+				    #"Changed Type" = Table.TransformColumnTypes(installed_capacity1,{{"financial_year", type text}, {"fy_end_year", Int64.Type}, {"total_capacity_mw", type number}, {"thermal_capacity_mw", Int64.Type}, {"coal_capacity_mw", Int64.Type}, {"gas_capacity_mw", Int64.Type}, {"renewable_capacity_mw", type number}, {"hydro_capacity_mw", Int64.Type}, {"small_hydro_capacity_mw", Int64.Type}, {"wind_capacity_mw", type number}, {"solar_capacity_mw", type number}, {"total_gross_gen_mu", type number}, {"total_net_gen_mu", type number}, {"thermal_gen_mu", type number}, {"coal_gen_mu", type number}, {"gas_gen_mu", type number}, {"renewable_gen_mu", type number}, {"hydro_gen_mu", type number}, {"small_hydro_gen_mu", type number}, {"wind_gen_mu", type number}, {"solar_gen_mu", type number}, {"data_type", type text}, {"source_url", type text}, {"total_gross_gen_bu", type number}, {"total_net_gen_bu", type number}, {"aux_consumption_pct", type number}, {"renewable_cap_share_pct", type number}, {"thermal_cap_share_pct", type number}, {"renewable_gen_share_pct", type number}, {"thermal_gen_share_pct", type number}, {"implied_fleet_utilization_pct", type number}, {"capacity_yoy_pct", type number}, {"generation_yoy_pct", type number}, {"re_capacity_yoy_pct", type number}, {"re_generation_yoy_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

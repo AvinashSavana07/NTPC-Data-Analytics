@@ -1,0 +1,31 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["fuel_consumption","installed_capacity","ntpc_financials","operational_kpis","plant_details","plant_performance_sample","power_generation","renewable_energy","calendar","KPI Measures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fuel_consumption
+ref table installed_capacity
+ref table ntpc_financials
+ref table operational_kpis
+ref table plant_details
+ref table plant_performance_sample
+ref table power_generation
+ref table renewable_energy
+ref table calendar
+ref table DateTableTemplate_75ed9927-2807-4733-b6e9-4db4c9404281
+ref table LocalDateTable_69f136e5-e39f-4b27-affd-fe7c4d92ed0d
+ref table LocalDateTable_5474957e-c762-42b3-9668-c98c5320480a
+ref table 'KPI Measures'
+
+ref cultureInfo en-US
+
