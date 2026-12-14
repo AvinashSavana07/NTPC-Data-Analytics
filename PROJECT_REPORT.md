@@ -66,12 +66,6 @@ python3 sql/database_setup.py
 streamlit run dashboard/app.py
 ```
 
-## Key Visuals
-| Financial Growth (FY16–FY26) | Renewable Energy Transition (FY21–FY26) |
-| :---: | :---: |
-| ![Financial Trends](screenshots/01_financial_trends.png) | ![Renewable Transition](screenshots/03_renewable_transition.png) |
-
-
 ---
 
 # Business Insights & Strategic Recommendations — NTPC Limited (FY2016–FY2026)

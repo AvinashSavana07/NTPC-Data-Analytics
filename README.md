@@ -124,8 +124,3 @@ streamlit run dashboard/app.py
 - **Enhanced Project (Recommended)**: Open [`powerbi/NTPC_Dashboard.pbip`](powerbi/NTPC_Dashboard.pbip) in Microsoft Power BI Desktop (Windows) with the PBIR/TMDL preview features enabled. Local `.pbi/localSettings.json` and `.pbi/cache.abf` are regenerated automatically on open.
 - **Note on CSV Source Paths**: The semantic model TMDL table expressions point to local CSV paths under `data/processed/`; update the `p = pathlib.Path(...)` / `File.Contents(...)` path in Power Query (or TMDL) to match your clone folder before clicking Refresh.
 - **Documentation & Spec**: See [`powerbi/Dashboard_Guide.md`](powerbi/Dashboard_Guide.md) for the full 5-page layout grid and visual specifications, or [`powerbi/NTPC_Dashboard.pdf`](powerbi/NTPC_Dashboard.pdf) for an offline PDF export.
-
-## Key Analytical Visuals
-| Financial Growth (FY16–FY26) | Renewable Energy Transition (FY21–FY26) |
-| :---: | :---: |
-| ![Financial Trends](screenshots/01_financial_trends.png) | ![Renewable Transition](screenshots/03_renewable_transition.png) |
