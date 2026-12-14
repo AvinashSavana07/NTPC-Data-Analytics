@@ -29,8 +29,8 @@ NTPC-Data-Analytics/
 ├── dashboard/          # 5-page interactive Streamlit web app (app.py, charts.py, utils.py)
 ├── excel/              # 7-tab formula-driven workbook (NTPC_Analytics.xlsx)
 ├── powerbi/            # NTPC_Dashboard.pbip (PBIR + TMDL), NTPC_Theme.json, assets/ntpc_logo.png, Dashboard_Guide.md, DAX_Measures.md, NTPC_Dashboard.pdf
-├── reports/            # Project_Report.pdf, Project_Presentation.pptx, Project_Presentation.pdf, Business_Insights.md
-├── screenshots/        # 5 direct Power BI Desktop screenshots (pbi_01..pbi_05) + 8 analytical charts & diagrams
+├── reports/            # Project_Report.pdf, Project_Presentation.pptx, Project_Presentation.pdf
+├── screenshots/        # 5 direct Power BI Desktop screenshots (pbi_01..pbi_05) + architecture diagram
 ├── docs/               # DATA_DICTIONARY.md, PROJECT_ARCHITECTURE.md, SQL_DOCUMENTATION.md, PORTFOLIO_MATERIALS.md
 ├── requirements.txt
 └── README.md

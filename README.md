@@ -76,8 +76,8 @@ NTPC-Data-Analytics/
 │   ├── Dashboard_Guide.md              # 5-page layout grid & visual specification
 │   ├── DAX_Measures.md                 # 28-measure DAX reference library
 │   └── NTPC_Dashboard.pdf              # 5-page Power BI Desktop PDF export
-├── reports/                            # Project_Report.pdf, Project_Presentation.pptx, Project_Presentation.pdf, Business_Insights.md
-├── screenshots/                        # 5 direct Power BI Desktop captures (pbi_01..pbi_05) + 8 analytical charts & diagrams
+├── reports/                            # Project_Report.pdf, Project_Presentation.pptx, Project_Presentation.pdf
+├── screenshots/                        # 5 direct Power BI Desktop captures (pbi_01..pbi_05) + architecture diagram
 ├── docs/                               # DATA_DICTIONARY.md, PROJECT_ARCHITECTURE.md, SQL_DOCUMENTATION.md, PORTFOLIO_MATERIALS.md
 ├── .gitignore                          # Excludes Python caches and Power BI localSettings.json / cache.abf
 ├── BUSINESS_INSIGHTS.md
