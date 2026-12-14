@@ -7,7 +7,7 @@
 ## Project Overview
 An end-to-end **Data Analytics & Business Intelligence** portfolio project analyzing **NTPC Limited** (National Thermal Power Corporation), India's largest integrated power utility (~87.79 GW operational group capacity / 89.11 GW incl. international JV; ~23% of India's electricity generation).
 
-Built with **Python, SQL (SQLite), Excel, Power BI (`.pbip` + PBIR + TMDL + `.pbix` + DAX), and Streamlit**, both the **Power BI** and **Streamlit** dashboards share a unified Fortune 500 corporate design (`#0B2545` midnight navy navigation rail, `#0D9488` teal active accents, `#F4F6FA` canvas, NTPC bilingual logo, clean slicer pills, and rounded elevated KPI & chart cards).
+Built with **Python, SQL (SQLite), Excel, Power BI (`.pbip` + PBIR + TMDL + DAX), and Streamlit**, both the **Power BI** and **Streamlit** dashboards share a unified Fortune 500 corporate design (`#0B2545` midnight navy navigation rail, `#0D9488` teal active accents, `#F4F6FA` canvas, NTPC bilingual logo, clean slicer pills, and rounded elevated KPI & chart cards).
 
 The repository evaluates:
 - **11 years of consolidated financials** (**FY2016–FY2026**)
@@ -17,7 +17,7 @@ The repository evaluates:
 
 ## Executive Dashboard Preview
 ![Power BI Desktop — Page 1: Executive Overview](screenshots/pbi_01_executive_overview.png)
-*Live Power BI Desktop capture — Page 1: Executive Overview ([Open `.pbip` Project](powerbi/NTPC_Dashboard.pbip) · [Baseline `.pbix`](powerbi/NTPC_Dashboard.pbix) · [Live Streamlit App](https://ntpc-data-analytics.streamlit.app))*
+*Live Power BI Desktop capture — Page 1: Executive Overview ([Open `.pbip` Project](powerbi/NTPC_Dashboard.pbip) · [Offline PDF Export](powerbi/NTPC_Dashboard.pdf) · [Live Streamlit App](https://ntpc-data-analytics.streamlit.app))*
 
 ## Key Business Insights at a Glance
 - **2.38x Revenue & 2.43x Net Profit Growth (FY16–FY26)**: Revenue grew from ₹78,705.5 Cr to ₹1,87,384.6 Cr (9.06% CAGR); Attributable Net Profit rose to ₹24,681.7 Cr (Group PAT: ₹27,546 Cr in FY26).
@@ -50,7 +50,7 @@ All 5 previews below are **direct screenshots captured from Power BI Desktop** r
 | **Power BI Project (`.pbip`)** | Primary unified corporate 5-page Power BI Desktop project (PBIR + TMDL semantic model, 24 live DAX measures, theme & logo) | [`powerbi/NTPC_Dashboard.pbip`](powerbi/NTPC_Dashboard.pbip) |
 | **Power BI Report & Model Folders** | Version-controlled JSON page/visual definitions (`PBIR`) and `TMDL` star-schema semantic model | [`NTPC_Dashboard.Report/`](powerbi/NTPC_Dashboard.Report/) · [`NTPC_Dashboard.SemanticModel/`](powerbi/NTPC_Dashboard.SemanticModel/) |
 | **Power BI Theme, Logo & Guide** | Corporate JSON theme, NTPC bilingual badge logo, and 5-page layout specification | [`NTPC_Theme.json`](powerbi/NTPC_Theme.json) · [`ntpc_logo.png`](powerbi/assets/ntpc_logo.png) · [`Dashboard_Guide.md`](powerbi/Dashboard_Guide.md) |
-| **Power BI Workbook (`.pbix`) & PDF** | Baseline standalone `.pbix` workbook and optional offline 5-page static PDF export (screenshots above are direct Desktop captures) | [`powerbi/NTPC_Dashboard.pbix`](powerbi/NTPC_Dashboard.pbix) · [`powerbi/NTPC_Dashboard.pdf`](powerbi/NTPC_Dashboard.pdf) |
+| **Power BI PDF Export (5 Pages)** | Updated 5-page Power BI Desktop PDF export for offline sharing (README previews above are direct PNG captures) | [`powerbi/NTPC_Dashboard.pdf`](powerbi/NTPC_Dashboard.pdf) |
 | **Streamlit Interactive Web App** | 5-page Python & Plotly dashboard matching the Power BI Fortune 500 corporate design | [https://ntpc-data-analytics.streamlit.app](https://ntpc-data-analytics.streamlit.app) · [`dashboard/app.py`](dashboard/app.py) |
 | **Excel Analytics Workbook** | 7-tab formula-driven workbook with KPIs, financial/generation models, and native charts | [`excel/NTPC_Analytics.xlsx`](excel/NTPC_Analytics.xlsx) |
 | **Executive PDF Report** | 6-page publication-grade analytical report with embedded high-res visuals | [`reports/Project_Report.pdf`](reports/Project_Report.pdf) |
@@ -75,10 +75,9 @@ NTPC-Data-Analytics/
 │   ├── NTPC_Theme.json                 # Unified Fortune 500 corporate Power BI theme
 │   ├── Dashboard_Guide.md              # 5-page layout grid & visual specification
 │   ├── DAX_Measures.md                 # 28-measure DAX reference library
-│   ├── NTPC_Dashboard.pbix             # Baseline standalone workbook
-│   └── NTPC_Dashboard.pdf              # Optional offline PDF export
+│   └── NTPC_Dashboard.pdf              # 5-page Power BI Desktop PDF export
 ├── reports/                            # Project_Report.pdf, Project_Presentation.pptx, Project_Presentation.pdf, Business_Insights.md
-├── screenshots/                        # 5 direct Power BI Desktop captures (pbi_01..pbi_05) + 9 analytical charts & diagrams
+├── screenshots/                        # 5 direct Power BI Desktop captures (pbi_01..pbi_05) + 8 analytical charts & diagrams
 ├── docs/                               # DATA_DICTIONARY.md, PROJECT_ARCHITECTURE.md, SQL_DOCUMENTATION.md, PORTFOLIO_MATERIALS.md
 ├── .gitignore                          # Excludes Python caches and Power BI localSettings.json / cache.abf
 ├── BUSINESS_INSIGHTS.md
@@ -92,7 +91,7 @@ NTPC-Data-Analytics/
 | :--- | :--- |
 | **Data Engineering & EDA** | Python 3, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Jupyter Notebooks |
 | **Relational Database & SQL** | SQLite 3 (9-table Star Schema, 27 Analytical SQL Queries with CTEs & Window Functions) |
-| **Interactive BI & Spreadsheets** | Power BI Desktop (`.pbip` / PBIR / TMDL + `.pbix`, 24 live DAX measures & 28-measure library, JSON Theme), Streamlit, Plotly, Microsoft Excel (`openpyxl`, live formulas & charts) |
+| **Interactive BI & Spreadsheets** | Power BI Desktop (`.pbip` / PBIR / TMDL, 24 live DAX measures & 28-measure library, JSON Theme), Streamlit, Plotly, Microsoft Excel (`openpyxl`, live formulas & charts) |
 | **Reporting & Portfolio** | Executive PDF Report, 13-Slide PowerPoint Deck, Git & GitHub |
 
 ## Data Sources & Integrity
@@ -124,7 +123,7 @@ streamlit run dashboard/app.py
 ### Opening the Power BI Dashboard
 - **Enhanced Project (Recommended)**: Open [`powerbi/NTPC_Dashboard.pbip`](powerbi/NTPC_Dashboard.pbip) in Microsoft Power BI Desktop (Windows) with the PBIR/TMDL preview features enabled. Local `.pbi/localSettings.json` and `.pbi/cache.abf` are regenerated automatically on open.
 - **Note on CSV Source Paths**: The semantic model TMDL table expressions point to local CSV paths under `data/processed/`; update the `p = pathlib.Path(...)` / `File.Contents(...)` path in Power Query (or TMDL) to match your clone folder before clicking Refresh.
-- **Baseline Workbook**: [`powerbi/NTPC_Dashboard.pbix`](powerbi/NTPC_Dashboard.pbix) is also kept in `powerbi/` for standalone opening (see [`powerbi/Dashboard_Guide.md`](powerbi/Dashboard_Guide.md) for the full visual and layout spec).
+- **Documentation & Spec**: See [`powerbi/Dashboard_Guide.md`](powerbi/Dashboard_Guide.md) for the full 5-page layout grid and visual specifications, or [`powerbi/NTPC_Dashboard.pdf`](powerbi/NTPC_Dashboard.pdf) for an offline PDF export.
 
 ## Key Analytical Visuals
 | Financial Growth (FY16–FY26) | Renewable Energy Transition (FY21–FY26) |

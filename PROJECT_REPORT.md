@@ -28,9 +28,9 @@ NTPC-Data-Analytics/
 ├── sql/                # schema.sql, database_setup.py, ntpc_analytics.db, 27 analysis_queries.sql
 ├── dashboard/          # 5-page interactive Streamlit web app (app.py, charts.py, utils.py)
 ├── excel/              # 7-tab formula-driven workbook (NTPC_Analytics.xlsx)
-├── powerbi/            # NTPC_Dashboard.pbip (PBIR + TMDL), NTPC_Theme.json, assets/ntpc_logo.png, Dashboard_Guide.md, DAX_Measures.md, baseline .pbix/.pdf
+├── powerbi/            # NTPC_Dashboard.pbip (PBIR + TMDL), NTPC_Theme.json, assets/ntpc_logo.png, Dashboard_Guide.md, DAX_Measures.md, NTPC_Dashboard.pdf
 ├── reports/            # Project_Report.pdf, Project_Presentation.pptx, Project_Presentation.pdf, Business_Insights.md
-├── screenshots/        # 5 direct Power BI Desktop screenshots (pbi_01..pbi_05) + 9 analytical charts & diagrams
+├── screenshots/        # 5 direct Power BI Desktop screenshots (pbi_01..pbi_05) + 8 analytical charts & diagrams
 ├── docs/               # DATA_DICTIONARY.md, PROJECT_ARCHITECTURE.md, SQL_DOCUMENTATION.md, PORTFOLIO_MATERIALS.md
 ├── requirements.txt
 └── README.md
@@ -41,7 +41,7 @@ NTPC-Data-Analytics/
 | :--- | :--- |
 | **Data Engineering & EDA** | Python 3, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Jupyter Notebooks |
 | **Relational Database & SQL** | SQLite 3 (9-table Star Schema, 27 Analytical SQL Queries with Window Functions) |
-| **Interactive BI & Spreadsheets** | Power BI Desktop (5-page `.pbip` / PBIR / TMDL + baseline `.pbix`, 24 live DAX measures & 28-measure library, JSON Theme), Streamlit, Plotly, Microsoft Excel (`openpyxl`, live formulas & charts) |
+| **Interactive BI & Spreadsheets** | Power BI Desktop (5-page `.pbip` / PBIR / TMDL, 24 live DAX measures & 28-measure library, JSON Theme), Streamlit, Plotly, Microsoft Excel (`openpyxl`, live formulas & charts) |
 | **Reporting & Portfolio** | Executive PDF Report, 13-Slide Interview PowerPoint Deck, Git & GitHub |
 
 ## Data Sources & Integrity
