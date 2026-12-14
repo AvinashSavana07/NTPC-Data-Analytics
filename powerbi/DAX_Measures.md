@@ -1,6 +1,6 @@
 # NTPC Power Generation & Business Performance — Power BI DAX Measures Library
 
-> **Power BI Deliverable:** All 28 DAX measures below are implemented in the built 5-page Power BI Desktop dashboard ([`NTPC_Dashboard.pbix`](NTPC_Dashboard.pbix)), accompanied by a 5-page PDF preview ([`NTPC_Dashboard.pdf`](NTPC_Dashboard.pdf)), the corporate JSON theme ([`NTPC_Theme.json`](NTPC_Theme.json)), and the page-by-page specification ([`Dashboard_Guide.md`](Dashboard_Guide.md)). For an interactive browser-based experience, launch `streamlit run dashboard/app.py`.
+> **Power BI Deliverable:** Reference library of 28 DAX measures supporting the unified 5-page Power BI Project ([`NTPC_Dashboard.pbip`](NTPC_Dashboard.pbip), 24 live measures implemented in `NTPC_Dashboard.SemanticModel/definition/tables/KPI Measures.tmdl`) and baseline workbook ([`NTPC_Dashboard.pbix`](NTPC_Dashboard.pbix)), styled with [`NTPC_Theme.json`](NTPC_Theme.json) and documented in [`Dashboard_Guide.md`](Dashboard_Guide.md). For an interactive browser-based experience, launch `streamlit run dashboard/app.py`.
 
 ## 1. Financial KPIs (`ntpc_financials`)
 

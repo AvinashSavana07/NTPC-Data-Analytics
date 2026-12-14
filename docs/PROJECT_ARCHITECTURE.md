@@ -9,5 +9,5 @@
 4. **Business Intelligence & Presentation Layer (`dashboard/`, `excel/`, `powerbi/`, `reports/`)**:
    - **Streamlit 5-Page Web App**: Interactive Plotly visuals, slicers, and CSV exports.
    - **Excel Analytics Workbook**: 7 formatted sheets with live formulas, conditional formatting, and native charts.
-   - **Power BI Package**: Built 5-page interactive Power BI Desktop workbook (`NTPC_Dashboard.pbix`), 5-page PDF preview (`NTPC_Dashboard.pdf`), 28 DAX measures, custom NTPC JSON theme, and dashboard guide.
+   - **Power BI Package**: 5-page Fortune 500 corporate Power BI Project (`NTPC_Dashboard.pbip`, `NTPC_Dashboard.Report/` PBIR + `NTPC_Dashboard.SemanticModel/` TMDL with 24 live DAX measures), `NTPC_Theme.json`, `assets/ntpc_logo.png`, `DAX_Measures.md` (28-measure reference library), `Dashboard_Guide.md`, plus baseline `NTPC_Dashboard.pbix` and optional `NTPC_Dashboard.pdf`.
    - **Executive Deliverables**: Publication-grade PDF Report (`Project_Report.pdf`) and 13-slide interview-ready PowerPoint deck (`Project_Presentation.pptx`).

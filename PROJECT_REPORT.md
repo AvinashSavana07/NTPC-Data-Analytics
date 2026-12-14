@@ -8,7 +8,7 @@ An end-to-end, industry-grade Data Analytics & Business Intelligence portfolio p
 Built using **Python, SQL (SQLite), Excel, Power BI (DAX), and Streamlit**, this repository evaluates 11 years of consolidated financials (**FY2016–FY2026**), 6 years of fuel-wise power generation and renewable energy expansion (**FY2021–FY2026**), coal supply security, operational efficiency (PLF, PAF, receivables, workforce), and NTPC's official 39-station coal fleet.
 
 ## Executive Dashboard Preview
-![Executive Dashboard Preview](screenshots/08_dashboard_executive_preview.png)
+![Power BI Desktop — Page 1: Executive Overview](screenshots/pbi_01_executive_overview.png)
 
 ## Key Business Insights at a Glance
 - **2.38x Revenue & 2.43x Net Profit Growth (FY16–FY26)**: Revenue grew from ₹78,705.5 Cr to ₹1,87,384.6 Cr (9.06% CAGR); Attributable Net Profit rose to ₹24,681.7 Cr (Group PAT: ₹27,546 Cr in FY26).
@@ -22,15 +22,15 @@ Built using **Python, SQL (SQLite), Excel, Power BI (DAX), and Streamlit**, this
 NTPC-Data-Analytics/
 ├── data/
 │   ├── raw/            # 5 authentic publicly sourced NTPC CSV datasets
-│   ├── processed/      # 7 cleaned & feature-engineered CSV datasets
+│   ├── processed/      # 8 cleaned & feature-engineered CSV datasets
 │   └── sample/         # Clearly labeled illustrative plant-level PLF dataset
 ├── notebooks/          # 4 executed Jupyter notebooks (Collection, Cleaning, EDA, Insights)
 ├── sql/                # schema.sql, database_setup.py, ntpc_analytics.db, 27 analysis_queries.sql
 ├── dashboard/          # 5-page interactive Streamlit web app (app.py, charts.py, utils.py)
 ├── excel/              # 7-tab formula-driven workbook (NTPC_Analytics.xlsx)
-├── powerbi/            # Built 5-page NTPC_Dashboard.pbix, NTPC_Dashboard.pdf, 28 DAX measures, NTPC_Theme.json, Dashboard_Guide.md
+├── powerbi/            # NTPC_Dashboard.pbip (PBIR + TMDL), NTPC_Theme.json, assets/ntpc_logo.png, Dashboard_Guide.md, DAX_Measures.md, baseline .pbix/.pdf
 ├── reports/            # Project_Report.pdf, Project_Presentation.pptx, Project_Presentation.pdf, Business_Insights.md
-├── screenshots/        # 9 high-resolution analytical charts & architecture diagram
+├── screenshots/        # 5 direct Power BI Desktop screenshots (pbi_01..pbi_05) + 9 analytical charts & diagrams
 ├── docs/               # DATA_DICTIONARY.md, PROJECT_ARCHITECTURE.md, SQL_DOCUMENTATION.md, PORTFOLIO_MATERIALS.md
 ├── requirements.txt
 └── README.md
@@ -41,7 +41,7 @@ NTPC-Data-Analytics/
 | :--- | :--- |
 | **Data Engineering & EDA** | Python 3, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Jupyter Notebooks |
 | **Relational Database & SQL** | SQLite 3 (9-table Star Schema, 27 Analytical SQL Queries with Window Functions) |
-| **Interactive BI & Spreadsheets** | Power BI Desktop (5-page `.pbix` + PDF Preview, 28 DAX Measures & JSON Theme), Streamlit, Plotly, Microsoft Excel (`openpyxl`, live formulas & charts) |
+| **Interactive BI & Spreadsheets** | Power BI Desktop (5-page `.pbip` / PBIR / TMDL + baseline `.pbix`, 24 live DAX measures & 28-measure library, JSON Theme), Streamlit, Plotly, Microsoft Excel (`openpyxl`, live formulas & charts) |
 | **Reporting & Portfolio** | Executive PDF Report, 13-Slide Interview PowerPoint Deck, Git & GitHub |
 
 ## Data Sources & Integrity
